@@ -1,23 +1,23 @@
 {
   "expo": {
     "name": "lamborghini-api-consumer",
-    "slug": "lamborghini-api-consumer",
+    "slug": "Lamborghini-api-consumer",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/lamborghini_logo.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#222"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/lamborghini_logo.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
